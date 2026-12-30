@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'LG Smart_H2.0 B';
+    src: url('LGSmHaTB.woff2') format('woff2'),
+        url('LGSmHaTB.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LG Smart_H2.0 L';
+    src: url('LGSmHaTL.woff2') format('woff2'),
+        url('LGSmHaTL.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LG Smart_H2.0 R';
+    src: url('LGSmHaTR.woff2') format('woff2'),
+        url('LGSmHaTR.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LG Smart_H2.0 SB';
+    src: url('LGSmHaTSB.woff2') format('woff2'),
+        url('LGSmHaTSB.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
